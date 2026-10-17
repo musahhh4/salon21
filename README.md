@@ -1,10 +1,10 @@
-# 💇‍♀️ Glamour Hair & Beauty Studio: Salon Booking System
+#  Glamour Hair & Beauty Studio: Salon Booking System
 
 A **C# Windows Forms desktop application** that manages hair salon appointments from start to finish. Customers can register, log in, choose a hairstyle, book a date and time, accept the terms and conditions, pay by card and receive a booking summary. The application validates every input and prevents scheduling conflicts such as double bookings.
 
 ---
 
-## ✨ Key features
+##  Key features
 
 - **Welcome homepage** with salon location, operating hours, services, contact details and booking policy
 - **Member login** with a "Show password" option
@@ -20,7 +20,7 @@ A **C# Windows Forms desktop application** that manages hair salon appointments 
 
 ---
 
-## 🧰 Tech stack
+##  Tech stack
 
 | Layer | Technology |
 |---|---|
@@ -32,7 +32,7 @@ A **C# Windows Forms desktop application** that manages hair salon appointments 
 
 ---
 
-## 📸 Screenshots
+##  Screenshots
 
 ![Homepage](screenshots/01-homepage.png)
 
@@ -54,7 +54,7 @@ A **C# Windows Forms desktop application** that manages hair salon appointments 
 
 ---
 
-## 🚀 Getting started
+##  Getting started
 
 ### Prerequisites
 - Windows 10 or 11
@@ -77,25 +77,25 @@ The application opens on the **Homepage**. Click **Visit Salon** to go to the lo
 
 ---
 
-## 🗺️ How the application flows
+##  How the application flows
 
 `Homepage` → `Login` (or `Register`) → `Book An Appointment` → `Payment` → `Terms & Conditions` → `Payment Approved` → `Booking Summary`
 
 ---
 
-## 📚 Documentation
+##  Documentation
 
 The full documentation (requirements, design, screen-by-screen walkthrough, validation rules, business rules, testing and future improvements) is in **[docs/DOCUMENTATION.md](docs/DOCUMENTATION.md)**.
 
 ---
 
-## 🔒 Privacy and security note
+##  Privacy and security note
 
 The card details shown in the screenshots are **dummy test values**. Do not enter real card details, and never store real card data in this application. Personal details in the screenshots (such as phone numbers) have been blurred.
 
 ---
 
-## 🔮 Future improvements
+##  Future improvements
 
 - Make the cancellation rule consistent across the application (the homepage says 2 hours, the Terms and Conditions say 24 hours)
 - Integrate a real payment gateway instead of a card-details form
@@ -106,8 +106,8 @@ The card details shown in the screenshots are **dummy test values**. Do not ente
 
 ---
 
-## 👤 Author
+##  Author
 
 **Bongumusa Seluleko Gumede**
 BCom Information Systems & Technology, University of KwaZulu-Natal
-🔗 [LinkedIn](https://www.linkedin.com/in/bongumusagumede/) · 💻 [GitHub](https://github.com/musahhh4)
+ [LinkedIn](https://www.linkedin.com/in/bongumusagumede/) ·  [GitHub](https://github.com/musahhh4)
